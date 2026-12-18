@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aljadeed-taghdhiya.pages.dev/sitemap.xml
